@@ -1,4 +1,4 @@
-Welcome to the DoCaoDuy wiki!
+Welcome to the DoCaoDuy AI-Baitap1 wiki!
 
 1.There are different interpretations of artificial intelligence in different contexts. Please elaborate on the artificial intelligence in your eyes?
 
